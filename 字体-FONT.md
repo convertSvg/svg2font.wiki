@@ -1,5 +1,3 @@
-# 字体
-
 ### TrueType
 
 **TrueType**是由[美国](https://zh.wikipedia.org/wiki/美国)[苹果公司](https://zh.wikipedia.org/wiki/苹果公司)和[微软](https://zh.wikipedia.org/wiki/微软)公司共同开发的一种[计算机](https://zh.wikipedia.org/wiki/电脑)[轮廓](https://zh.wikipedia.org/w/index.php?title=轮廓&action=edit&redlink=1)[字体](https://zh.wikipedia.org/wiki/字体)（[曲线描边字](https://zh.wikipedia.org/wiki/襯線字)）类型标准。这种类型字体文件的[扩展名](https://zh.wikipedia.org/wiki/扩展名)是`.ttf`，类型代码是`tfil`。
