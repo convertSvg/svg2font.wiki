@@ -1,4 +1,4 @@
-### TrueType
+## TrueType
 
 **TrueType**是由[美国](https://zh.wikipedia.org/wiki/美国)[苹果公司](https://zh.wikipedia.org/wiki/苹果公司)和[微软](https://zh.wikipedia.org/wiki/微软)公司共同开发的一种[计算机](https://zh.wikipedia.org/wiki/电脑)[轮廓](https://zh.wikipedia.org/w/index.php?title=轮廓&action=edit&redlink=1)[字体](https://zh.wikipedia.org/wiki/字体)（[曲线描边字](https://zh.wikipedia.org/wiki/襯線字)）类型标准。这种类型字体文件的[扩展名](https://zh.wikipedia.org/wiki/扩展名)是`.ttf`，类型代码是`tfil`。
 
@@ -6,7 +6,7 @@
 
 在新开发的[OpenType](https://zh.wikipedia.org/wiki/OpenType)类型字体中，可以选择PostScript还是TrueType作为记述方式。
 
-### OpenType
+## OpenType
 
 **OpenType**，是一种可缩放字体（scalable font）[计算机字体](https://zh.wikipedia.org/wiki/电脑字体)类型，采用[PostScript](https://zh.wikipedia.org/wiki/PostScript)格式，是[美国](https://zh.wikipedia.org/wiki/美國)[微软公司](https://zh.wikipedia.org/wiki/微软公司)与[Adobe](https://zh.wikipedia.org/wiki/Adobe)公司联合开发，用来替代[TrueType](https://zh.wikipedia.org/wiki/TrueType)字体的新字体。这类字体的[文件扩展名](https://zh.wikipedia.org/wiki/文件扩展名)有`.otf、.ttf、.ttc`，类型代码是`OTTO`，现行标准为OpenType 1.8.2。
 
@@ -30,7 +30,7 @@ TTF——truetype PC机应用较好，苹果机兼容性很差！
 
 06、07年开始OT全面普及，到现在，很多设计师已经不提供TT版本的作品了，市面上的TT都是历史遗留产。adobe在02年就把旗下产品全部换成OT
 
-### 网页开放字体格式(WOFF)
+## 网页开放字体格式(WOFF)
 
 WOFF （网页开放字体格式） 是由 Mozilla 与 Type Supply, LettError 及其他组织协同开发的一种新的网页字体格式。它使用了一种压缩版本，类似于 TrueType, OpenType, Open Font 所采用的 SFNT 结构，不过还添加了共用数据及用户私有数据结构，其中包括了自定义空间，其允许厂家和经销商提供许可证。
 
@@ -42,7 +42,7 @@ WOFF （网页开放字体格式） 是由 Mozilla 与 Type Supply, LettError �
 
 通过 [`@font-face`](https://developer.mozilla.org/zh-CN/docs/Web/CSS/@font-face) 这个 CSS 属性来为你的网站使用 WOFF 字体。它的工作方式与 OpenType 和 TrueType 十分相似，除了因使用压缩技术而使你的内容更快地加载。
 
-### color fonts（扩展）
+## color fonts（扩展）
 
 什么是颜色字体?
 
@@ -69,11 +69,11 @@ Resources：
 
 [fontself](https://www.fontself.com/)
 
-### OpenType 工具
+## OpenType 工具
 
 [opentype.js](https://opentype.js.org/) 是一个 OpenType 和 TrueType 字体解析器，检查原始字体元数据，`glyph`拆分。
 
-### other source
+## other source
 
 [WOFF File Format 2.0](https://www.w3.org/TR/WOFF2/)
 
