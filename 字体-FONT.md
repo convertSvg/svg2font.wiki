@@ -79,7 +79,7 @@ Resources：
 
 [WOFF File Format 1.0](https://www.w3.org/TR/WOFF/)
 
-[Web开放字体格式 WOFF]([https://zh.wikipedia.org/wiki/Web%E9%96%8B%E6%94%BE%E5%AD%97%E5%9E%8B%E6%A0%BC%E5%BC%8F](https://zh.wikipedia.org/wiki/Web開放字型格式))
+[Web开放字体格式 WOFF](https://zh.wikipedia.org/wiki/Web%E9%96%8B%E6%94%BE%E5%AD%97%E5%9E%8B%E6%A0%BC%E5%BC%8F)
 
 [Web 字体简介: TTF, OTF, WOFF, EOT & SVG](https://zhuanlan.zhihu.com/p/28179203)
 
